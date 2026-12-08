@@ -1,2 +1,3 @@
 import streamlit as st
-st.tittle8("Python for Anatithics Ed. 65")
+st.title8("Python for Anatithics Ed. 65")
+st.sidebar.title("Parametros")
